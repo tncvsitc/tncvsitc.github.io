@@ -4,15 +4,15 @@
     "url": "https://tncvsitc.duckdns.org",
     "icon": "https://icons.duckduckgo.com/ip3/tncvsitc.duckdns.org.ico",
     "slug": "社團網站",
-    "status": "up",
-    "uptime": "95.82%",
+    "status": "down",
+    "uptime": "95.84%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "95.82%",
+    "uptimeYear": "95.84%",
     "time": 1361,
     "timeDay": 962,
-    "timeWeek": 1387,
+    "timeWeek": 1063,
     "timeMonth": 1267,
     "timeYear": 1361,
     "dailyMinutesDown": {
@@ -21,7 +21,8 @@
       "2026-10-25": 1440,
       "2026-10-24": 1440,
       "2026-10-23": 1440,
-      "2026-10-22": 805
+      "2026-10-22": 805,
+      "2026-12-09": 0
     }
   }
 ]
